@@ -188,9 +188,3 @@ a.theme:hover em{color:#fff}
 .bigname,.tagline,.eyebrowtop,.hint{pointer-events:none}
 .loader{pointer-events:none}
 
-@media(min-width:821px){
-.copy .wrap{max-width:none;padding-left:clamp(20px,2.8vw,44px);padding-right:calc(min(42vw,60vh) + clamp(20px,2.8vw,44px) + 36px)}
-.copy h1{font-size:clamp(2.1rem,4.6vw,3.8rem)}
-.copy .lede{max-width:none}
-.tagline{left:clamp(20px,2.8vw,44px)}
-}

@@ -482,7 +482,7 @@ if(reduce){ready=true;pimg.classList.add("ready");}else dotIntro();
 function update(){
  const stage=$("stage"),W=stage.clientWidth,w=portrait.offsetWidth,mobile=W<=820;
  const max=story.offsetHeight-innerHeight, p=reduce?1:clamp(scrollY/max);
- const startX=(W-w)/2, endRight=Math.min(44,Math.max(20,W*0.028)), endX=W-endRight-w;
+ const startX=(W-w)/2, endRight=Math.max((W-1500)/2,0)+Math.min(72,Math.max(24,W*0.05)), endX=W-endRight-w;
  const s=mobile?0:ease(clamp((p-0.25)/0.45));
  strips.forEach((el,i)=>{const dir=i%2?1:-1;el.style.transform=`translateY(${dir*Math.sin(Math.PI*s)*(16+i*4)}px)`;});
  portrait.style.transform=`translateX(${startX+(endX-startX)*s}px)`;
