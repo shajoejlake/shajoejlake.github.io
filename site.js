@@ -1,63 +1,345 @@
 
-/* ============ EDIT THIS BLOCK ONLY ============ */
+/* ============ EDIT THIS BLOCK ONLY ============
+   works: type is article, report, brief, workingpaper or commentary.
+   themes uses the slugs listed in the themes list below. Newest first. */
 const SITE = {
-  name: "Shajoe J. Lake",
-  orcid: "https://orcid.org/0009-0002-5442-0329",
-  tagline: "PhD Researcher, University of Warwick",
-  photo: "images/shajoe.jpg",
-  email: "shajoelake@gmail.com",
-  booking: "",   // optional. Paste a Cal.com or Calendly link such as https://cal.com/yourname/30min to show a live booking calendar
-
-  social: [
-    {label:"LinkedIn", url:"https://www.linkedin.com/in/shajoelake/"},
-    {label:"ORCID", url:"https://orcid.org/0009-0002-5442-0329"},
-    {label:"Email",    url:"mailto:shajoelake@gmail.com"}
-  ],
-  intro: "Shajoe is a researcher, thinker and writer curious about how our world was shaped into its present form—and how we can begin unlearning and unpacking those structures. Moving across society, law and culture, his work explores critical ways to address the biggest challenges of our time, driven by a commitment to building a just, liberated future that honours and accommodates the beauty of our diverse human collective.",
-  bio: [
-    "Shajoe Lake is a global health lawyer, researcher and consultant who uses critical social theory to imagine a world where all people can live long, healthy and happy lives. He is currently pursuing a PhD in Global Health Law at the University of Warwick as a UKRI ESRC Doctoral Scholar. His research spans One Health, digital health and AI, international law, and global health, with a focus on critical political economy, aesthetics and affective economies.",
-    "Shajoe is currently a Research Assistant on a Wellcome Trust–funded project investigating the end of crises and the regulation of digital health data in Sub-Saharan Africa. Previously, he worked as an International Legal Adviser at the Global Strategy Lab, advising public and third sector stakeholders on how to design legal instruments to effectively govern One Health and antimicrobial resistance. Before that, he was a Research Fellow at the O’Neill Institute at Georgetown Law, leading and supporting academic, technical, and capacity building initiatives across Latin America and Caribbean.",
-    "He holds an LLB with First Class Honours from the University of the West Indies, an LLM in Global Health Law from Georgetown Law, and an MA in Social Science Research from the University of Warwick.",
-    "Shajoe is also a Bloomberg Philanthropies Healthy Food Policy Fellow."
-],
-  publications: [
-    {"year": "2026", "title": "America First Bilateral Health Agreements Threaten to Undermine the Multilateral Global Health Order", "venue": "Journal of Law, Medicine & Ethics", "authors": "Sharifah Sekalala, Shajoe J. Lake, Allan Maleche, Maria Birungi and Frank Ssekamwa", "url": "https://doi.org/10.1017/jme.2026.10274"},
-    {"year": "2026", "title": "Health before hype: a V-Model blueprint for African digital health and AI regulatory sandboxes", "venue": "International Health", "authors": "Sharifah Sekalala, Shajoe J. Lake, Jean Philbert Nsengimana, Martin Weiss and Jamiru Mpiima", "url": "https://doi.org/10.1093/inthealth/ihag067"},
-    {"year": "2026", "title": "Coercive containment of the Africa Group’s Equity Agenda in the WHO Pandemic Treaty negotiations", "venue": "London Review of International Law", "authors": "Shajoe J. Lake and Sharifah Sekalala", "url": "https://doi.org/10.1093/lril/lrag009"},
-    {"year": "2026", "title": "Building reparative futures demands a reckoning with the crisis form of global health", "venue": "PLOS Global Public Health", "authors": "Sharifah Sekalala, Eugene T. Richardson and Shajoe Lake", "url": "https://doi.org/10.1371/journal.pgph.0006473"},
-    {"year": "2026", "title": "America First, Africa Last? Health data deals and the new scramble for pathogens", "venue": "PLOS Global Public Health", "authors": "Sharifah Sekalala, Julia Robinson, Shajoe J. Lake, Allan Maleche and Timothy Wafula", "url": "https://doi.org/10.1371/journal.pgph.0005974"},
-    {"year": "2025", "title": "Stakeholder perceptions on institutional design of digital health regulatory frameworks: insights from Kenya, Rwanda and Uganda", "venue": "Oxford Open Digital Health", "authors": "Sharifah Sekalala and Shajoe J. Lake", "url": "https://doi.org/10.1093/oodh/oqaf010"},
-    {"year": "2024", "title": "Navigating time equity: Balancing urgency and inclusivity in pandemic treaty negotiations", "venue": "PLOS Global Public Health", "authors": "Sharifah Sekalala, Madhukar Pai, Shajoe Lake, Sarah Hodges, Yureshya Perera, Catherine Kyobutungi and Julia Robinson", "url": "https://doi.org/10.1371/journal.pgph.0003118"},
-    {"year": "2022", "title": "Antimicrobial Resistance Must Be Included in the Pandemic Instrument to Ensure Future Global Pandemic Readiness", "venue": "Journal of Law, Medicine & Ethics", "authors": "Shajoe J. Lake, Susan Rogers Van Katwyk and Steven J. Hoffman", "url": "https://doi.org/10.1017/jme.2022.74"},
-    {"year": "2022", "title": "Public Health Protection vs. Freedom of Commercial Expression in the Commonwealth Caribbean: The Case of Barbados and Jamaica", "venue": "Journal of Law, Medicine & Ethics", "authors": "Shajoe J. Lake, Kimberley E. Benjamin and Nicole D. Foster", "url": "https://doi.org/10.1017/jme.2022.56"},
-    {"year": "2022", "title": "Caricom’s efforts to tackle unhealthy diets: a cautionary tale for Latin America", "venue": "Revista Estudos Institucionais", "authors": "Nicole D. Foster, Andres Constantin and Shajoe J. Lake", "url": "https://doi.org/10.21783/rei.v8i2.663"}
-  ],
-  videos: [
+  "name": "Shajoe J. Lake",
+  "orcid": "https://orcid.org/0009-0002-5442-0329",
+  "tagline": "PhD Researcher, University of Warwick",
+  "photo": "images/shajoe.jpg",
+  "email": "shajoelake@gmail.com",
+  "booking": "",
+  "social": [
     {
-        "title": "Youth health and well-being in AI governance instruments",
-        "meta": "Digital Transformations for Health Lab, Nov 2025",
-        "id": "Dz_NgRpf40I"
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/shajoelake/"
     },
     {
-        "title": "Addressing Antimicrobial Resistance Through the Pandemic Treaty",
-        "meta": "Global Strategy Lab webinar, Feb 2023",
-        "id": "Vxs4dz2NbCs"
+      "label": "ORCID",
+      "url": "https://orcid.org/0009-0002-5442-0329"
     },
     {
-        "title": "Importance of Equity in AMR Policymaking",
-        "meta": "Global Strategy Lab webinar, Nov 2022",
-        "id": "Bg_c_XrJ_ck"
+      "label": "Email",
+      "url": "mailto:shajoelake@gmail.com"
     }
-],
-  reports: [
-    {"year": "2026", "title": "AI governance for youth health and well-being: closing policy gaps and building inclusive frameworks", "venue": "Chapter in Shaping AI governance for young people: Perspectives on health, policy and regulation (four-paper series chaired by Rohinton Medhora). Digital Transformations for Health Lab, Geneva, May 2026, pp. 55–76", "authors": "Shajoe J. Lake", "url": "https://cdn.prod.website-files.com/687cbb29cf02b40319f0acdf/6a16a581bc0b6e01364e2d56_DTH%20lab_AI%20in%20Health.pdf"},
-    {"year": "2025", "title": "Youth health and well-being in national, regional and global AI governance instruments", "venue": "Geneva Digital Transformations for Health Lab", "authors": "Shajoe J. Lake", "url": "https://cdn.prod.website-files.com/687cbb29cf02b40319f0acdf/69033a7638a957ce3974bcbc_Youth%20health%20and%20well-being%20in%20national%2C%20regional%20and%20global%20AI%20governance%20instruments-Shajoe.pdf"},
-    {"year": "2024", "title": "Public Health Decision-Making in CARICOM: Strengthening the Front-of-Package Nutrition Labelling Standardisation Programme", "venue": "Global Center for Legal Innovation on Food Environments, Healthy Caribbean Coalition and the Law and Health Research Unit, University of the West Indies, Cave Hill", "authors": "Shajoe Lake, Isabel Barbosa, Kimberley Benjamin, Andrés Constantin, Maisha Hutton and Nicole Foster", "url": "https://oneill.law.georgetown.edu/wp-content/uploads/2024/03/2024.03.19_PUBLIC-HEALTH-DECISION-MAKING-IN-CARICOM-Strengthening-the-Front-of-Package-Nutrition-Labelling-Standardisation-Programme.pdf"}
+  ],
+  "intro": "Shajoe is a researcher, thinker and writer curious about how our world was shaped into its present form—and how we can begin unlearning and unpacking those structures. Moving across society, law and culture, his work explores critical ways to address the biggest challenges of our time, driven by a commitment to building a just, liberated future that honours and accommodates the beauty of our diverse human collective.",
+  "bio": [
+      "Shajoe Lake is an international lawyer, researcher and global health consultant who uses critical social theory to imagine a world where all people can live long, healthy and happy lives. He helps governments, international organisations, nonprofits and private sector clients work through complex legal and regulatory challenges. He turns legal and scientific evidence into practical solutions that support effective decision-making and implementation.",
+      "As an academic, Shajoe is a PhD candidate in Global Health Law at the University of Warwick and a UKRI ESRC Doctoral Scholar at the Centre for Global Health Law. His research spans One Health, digital health and AI, international law and global health, with a focus on critical political economy, aesthetics and affective economies. He is also a Research Assistant on a Wellcome Trust–funded project investigating the end of crises and the regulation of digital health data in Sub-Saharan Africa.",
+      "As a consultant, Shajoe specialises in legislative and regulatory reform, policy development and institutional governance. He has advised stakeholders across North America, Europe, Latin America, the Caribbean and sub-Saharan Africa on public health, NCDs, food policy, One Health, antimicrobial resistance, digital health and AI, and consumer protection. His experience also includes advising international insurers on liability, risk management and occupational health and safety. He has practised as an attorney at law and has made representations to human rights tribunals in Latin America and sub-Saharan Africa.",
+      "Shajoe has held positions at the O’Neill Institute for National and Global Health Law at Georgetown Law, where he was a Research Fellow leading and supporting academic, technical and capacity building initiatives across Latin America and the Caribbean. He has also served as International Legal Adviser at the Global Strategy Lab at Osgoode Hall Law School, York University, advising public and third sector stakeholders on how to design legal instruments that govern One Health and antimicrobial resistance. He is a Bloomberg Philanthropies Healthy Food Policy Fellow.",
+      "Shajoe holds an LLB with First Class Honours from the University of the West Indies, an LLM in Global Health Law from Georgetown Law and an MA in Social Science Research from the University of Warwick."
+  ],
+  "videos": [
+    {
+      "title": "Youth health and well-being in AI governance instruments",
+      "meta": "Digital Transformations for Health Lab, Nov 2025",
+      "id": "Dz_NgRpf40I"
+    },
+    {
+      "title": "Addressing Antimicrobial Resistance Through the Pandemic Treaty",
+      "meta": "Global Strategy Lab webinar, Feb 2023",
+      "id": "Vxs4dz2NbCs"
+    },
+    {
+      "title": "Importance of Equity in AMR Policymaking",
+      "meta": "Global Strategy Lab webinar, Nov 2022",
+      "id": "Bg_c_XrJ_ck"
+    }
+  ],
+  "themes": [
+    {
+      "slug": "global-health-law",
+      "name": "Global health law",
+      "blurb": "Treaties, institutions and legal orders that shape who gets to be healthy."
+    },
+    {
+      "slug": "global-health-governance",
+      "name": "Global health governance",
+      "blurb": "Power, finance and decision making in the institutions that steer global health."
+    },
+    {
+      "slug": "digital-colonialism",
+      "name": "Digital colonialism",
+      "blurb": "Extraction, ownership and colonial continuities in data and digital systems."
+    },
+    {
+      "slug": "data-sovereignty",
+      "name": "Data sovereignty",
+      "blurb": "Who holds authority over health data, pathogens and the value they generate."
+    },
+    {
+      "slug": "one-health",
+      "name": "One Health",
+      "blurb": "Human, animal and planetary health governed as one interdependent whole."
+    },
+    {
+      "slug": "racialisation",
+      "name": "Racialisation",
+      "blurb": "How race structures law, health and the distribution of life chances."
+    },
+    {
+      "slug": "critical-legal-theory",
+      "name": "Critical legal theory",
+      "blurb": "Interrogating how law makes, orders and legitimises the world we inherit."
+    },
+    {
+      "slug": "healthy-food-policy",
+      "name": "Healthy food policy",
+      "blurb": "Regulating food environments to prevent diet related disease."
+    },
+    {
+      "slug": "caricom-law",
+      "name": "CARICOM law and regulation",
+      "blurb": "Regional integration law and public health decision making in the Caribbean."
+    },
+    {
+      "slug": "pandemic-treaty",
+      "name": "Pandemic treaty design",
+      "blurb": "Negotiating the rules, equity commitments and compromises of the WHO pandemic agreement."
+    },
+    {
+      "slug": "law-and-capitalism",
+      "name": "Law and capitalism",
+      "blurb": "Political economy, property and the legal infrastructure of global markets."
+    },
+    {
+      "slug": "twail",
+      "name": "TWAIL",
+      "blurb": "Third World Approaches to International Law and the critique of empire."
+    },
+    {
+      "slug": "digital-health-ai",
+      "name": "Digital health and AI governance",
+      "blurb": "Regulating digital health systems and artificial intelligence."
+    }
+  ],
+  "works": [
+    {
+      "type": "article",
+      "year": "2026",
+      "title": "America First Bilateral Health Agreements Threaten to Undermine the Multilateral Global Health Order",
+      "venue": "Journal of Law, Medicine & Ethics",
+      "authors": "Sharifah Sekalala, Shajoe J. Lake, Allan Maleche, Maria Birungi and Frank Ssekamwa",
+      "url": "https://doi.org/10.1017/jme.2026.10274",
+      "themes": [
+        "global-health-law",
+        "global-health-governance",
+        "pandemic-treaty"
+      ]
+    },
+    {
+      "type": "article",
+      "year": "2026",
+      "title": "Health before hype: a V-Model blueprint for African digital health and AI regulatory sandboxes",
+      "venue": "International Health",
+      "authors": "Sharifah Sekalala, Shajoe J. Lake, Jean Philbert Nsengimana, Martin Weiss and Jamiru Mpiima",
+      "url": "https://doi.org/10.1093/inthealth/ihag067",
+      "themes": [
+        "digital-health-ai",
+        "data-sovereignty",
+        "global-health-law"
+      ]
+    },
+    {
+      "type": "article",
+      "year": "2026",
+      "title": "Coercive containment of the Africa Group’s Equity Agenda in the WHO Pandemic Treaty negotiations",
+      "venue": "London Review of International Law",
+      "authors": "Shajoe J. Lake and Sharifah Sekalala",
+      "url": "https://doi.org/10.1093/lril/lrag009",
+      "themes": [
+        "pandemic-treaty",
+        "global-health-governance",
+        "racialisation",
+        "twail",
+        "critical-legal-theory"
+      ]
+    },
+    {
+      "type": "article",
+      "year": "2026",
+      "title": "Building reparative futures demands a reckoning with the crisis form of global health",
+      "venue": "PLOS Global Public Health",
+      "authors": "Sharifah Sekalala, Eugene T. Richardson and Shajoe Lake",
+      "url": "https://doi.org/10.1371/journal.pgph.0006473",
+      "themes": [
+        "critical-legal-theory",
+        "racialisation",
+        "global-health-governance",
+        "law-and-capitalism"
+      ]
+    },
+    {
+      "type": "article",
+      "year": "2026",
+      "title": "America First, Africa Last? Health data deals and the new scramble for pathogens",
+      "venue": "PLOS Global Public Health",
+      "authors": "Sharifah Sekalala, Julia Robinson, Shajoe J. Lake, Allan Maleche and Timothy Wafula",
+      "url": "https://doi.org/10.1371/journal.pgph.0005974",
+      "themes": [
+        "digital-colonialism",
+        "data-sovereignty",
+        "global-health-governance",
+        "twail"
+      ]
+    },
+    {
+      "type": "article",
+      "year": "2025",
+      "title": "Stakeholder perceptions on institutional design of digital health regulatory frameworks: insights from Kenya, Rwanda and Uganda",
+      "venue": "Oxford Open Digital Health",
+      "authors": "Sharifah Sekalala and Shajoe J. Lake",
+      "url": "https://doi.org/10.1093/oodh/oqaf010",
+      "themes": [
+        "digital-health-ai",
+        "data-sovereignty",
+        "global-health-law"
+      ]
+    },
+    {
+      "type": "article",
+      "year": "2024",
+      "title": "Navigating time equity: Balancing urgency and inclusivity in pandemic treaty negotiations",
+      "venue": "PLOS Global Public Health",
+      "authors": "Sharifah Sekalala, Madhukar Pai, Shajoe Lake, Sarah Hodges, Yureshya Perera, Catherine Kyobutungi and Julia Robinson",
+      "url": "https://doi.org/10.1371/journal.pgph.0003118",
+      "themes": [
+        "pandemic-treaty",
+        "global-health-governance"
+      ]
+    },
+    {
+      "type": "article",
+      "year": "2022",
+      "title": "Antimicrobial Resistance Must Be Included in the Pandemic Instrument to Ensure Future Global Pandemic Readiness",
+      "venue": "Journal of Law, Medicine & Ethics",
+      "authors": "Shajoe J. Lake, Susan Rogers Van Katwyk and Steven J. Hoffman",
+      "url": "https://doi.org/10.1017/jme.2022.74",
+      "themes": [
+        "pandemic-treaty",
+        "one-health",
+        "global-health-law"
+      ]
+    },
+    {
+      "type": "article",
+      "year": "2022",
+      "title": "Public Health Protection vs. Freedom of Commercial Expression in the Commonwealth Caribbean: The Case of Barbados and Jamaica",
+      "venue": "Journal of Law, Medicine & Ethics",
+      "authors": "Shajoe J. Lake, Kimberley E. Benjamin and Nicole D. Foster",
+      "url": "https://doi.org/10.1017/jme.2022.56",
+      "themes": [
+        "caricom-law",
+        "healthy-food-policy",
+        "global-health-law"
+      ]
+    },
+    {
+      "type": "article",
+      "year": "2022",
+      "title": "Caricom’s efforts to tackle unhealthy diets: a cautionary tale for Latin America",
+      "venue": "Revista Estudos Institucionais",
+      "authors": "Nicole D. Foster, Andres Constantin and Shajoe J. Lake",
+      "url": "https://doi.org/10.21783/rei.v8i2.663",
+      "themes": [
+        "caricom-law",
+        "healthy-food-policy"
+      ]
+    },
+    {
+      "type": "report",
+      "year": "2026",
+      "title": "AI governance for youth health and well-being: closing policy gaps and building inclusive frameworks",
+      "venue": "Chapter in Shaping AI governance for young people: Perspectives on health, policy and regulation (four-paper series chaired by Rohinton Medhora). Digital Transformations for Health Lab, Geneva, May 2026, pp. 55–76",
+      "authors": "Shajoe J. Lake",
+      "url": "https://cdn.prod.website-files.com/687cbb29cf02b40319f0acdf/6a16a581bc0b6e01364e2d56_DTH%20lab_AI%20in%20Health.pdf",
+      "themes": [
+        "digital-health-ai",
+        "global-health-governance",
+        "global-health-law"
+      ]
+    },
+    {
+      "type": "report",
+      "year": "2025",
+      "title": "Youth health and well-being in national, regional and global AI governance instruments",
+      "venue": "Geneva Digital Transformations for Health Lab",
+      "authors": "Shajoe J. Lake",
+      "url": "https://cdn.prod.website-files.com/687cbb29cf02b40319f0acdf/69033a7638a957ce3974bcbc_Youth%20health%20and%20well-being%20in%20national%2C%20regional%20and%20global%20AI%20governance%20instruments-Shajoe.pdf",
+      "themes": [
+        "digital-health-ai",
+        "global-health-law"
+      ]
+    },
+    {
+      "type": "report",
+      "year": "2024",
+      "title": "Public Health Decision-Making in CARICOM: Strengthening the Front-of-Package Nutrition Labelling Standardisation Programme",
+      "venue": "Global Center for Legal Innovation on Food Environments, Healthy Caribbean Coalition and the Law and Health Research Unit, University of the West Indies, Cave Hill",
+      "authors": "Shajoe Lake, Isabel Barbosa, Kimberley Benjamin, Andrés Constantin, Maisha Hutton and Nicole Foster",
+      "url": "https://oneill.law.georgetown.edu/wp-content/uploads/2024/03/2024.03.19_PUBLIC-HEALTH-DECISION-MAKING-IN-CARICOM-Strengthening-the-Front-of-Package-Nutrition-Labelling-Standardisation-Programme.pdf",
+      "themes": [
+        "caricom-law",
+        "healthy-food-policy",
+        "global-health-law"
+      ]
+    },
+    {
+      "type": "workingpaper",
+      "year": "2026",
+      "title": "Futures that refuse to meet: Antiblackness, political death and the illusion of liberal reform",
+      "venue": "Multiversum Working Paper Series no. 11, Centre for Decolonising Knowledge in Teaching, Research and Practice (DECkNO), University of Bath",
+      "authors": "Shajoe J. Lake",
+      "url": "https://purehost.bath.ac.uk/ws/portalfiles/portal/393317351/WP_11._Futures_that_refuse_to_meet_Lake.pdf",
+      "themes": [
+        "racialisation",
+        "critical-legal-theory",
+        "twail"
+      ]
+    },
+    {
+        "type": "brief",
+        "year": "2022",
+        "title": "Addressing Antimicrobial Resistance through Negotiation of a Pandemic Instrument",
+        "venue": "Global Strategy Lab Policy Brief, York University and University of Ottawa",
+        "authors": "Shajoe Lake, Susan Rogers Van Katwyk and Steven J. Hoffman",
+        "url": "https://www.globalstrategylab.org/wp-content/uploads/2023/08/AMRPolicyBrief2022-05-30.pdf",
+        "themes": [
+            "pandemic-treaty",
+            "one-health",
+            "global-health-governance",
+            "global-health-law"
+        ]
+    }
+  ],
+  "types": [
+    {
+      "key": "article",
+      "name": "Journal articles"
+    },
+    {
+      "key": "report",
+      "name": "Commissioned reports"
+    },
+    {
+      "key": "brief",
+      "name": "Policy briefs"
+    },
+    {
+      "key": "workingpaper",
+      "name": "Working papers"
+    },
+    {
+      "key": "commentary",
+      "name": "Commentary"
+    }
   ]
 };
 /* =============================================== */
 
-const PAGES=[["index.html","Home"],["about.html","About"],["blog.html","Blog"],["publications.html","Publications"],["media.html","Media"],["book.html","Book"],["contact.html","Contact"]];
+const PAGES=[["index.html","Home"],["about.html","About"],["publications.html","Publications"],["blog.html","Blog"],["media.html","Media"],["book.html","Book"],["contact.html","Contact"]];
 const cur=location.pathname.split("/").pop()||"index.html";
 document.body.insertAdjacentHTML("afterbegin",`<nav><div class="wrap"><a class="logo" href="index.html">${SITE.name}</a>
 <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">&#9776;</button>
@@ -66,22 +348,29 @@ document.body.insertAdjacentHTML("beforeend",`<footer><div class="wrap">&copy; $
 
 const $=id=>document.getElementById(id);
 const videoHTML=v=>`<div class="video"><div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/${v.id}" loading="lazy" allowfullscreen title="${v.title}"></iframe></div><div class="cap"><h3>${v.title}</h3><small>${v.meta}</small></div></div>`;
-const pubHTML=p=>`<li><span class="yr">${p.year}</span><div><h3>${p.title}</h3><small>${p.venue}</small><br><small>${p.authors||""}</small></div><a class="lnk" href="${p.url}" target="_blank" rel="noopener">${p.url.toLowerCase().endsWith(".pdf")?"Open PDF":"Read"}</a></li>`;
 
 if($("homeVideos")) $("homeVideos").innerHTML=SITE.videos.map(videoHTML).join("");
-if($("homePubs")) $("homePubs").innerHTML=SITE.publications.slice(0,4).map(pubHTML).join("");
 if($("aboutText")) $("aboutText").innerHTML=SITE.bio.map(t=>`<p>${t}</p>`).join("");
 if($("homeIntro")) $("homeIntro").textContent=SITE.intro;
-if($("reportList")) $("reportList").innerHTML=SITE.reports.map(pubHTML).join("");
-if($("homeReports")) $("homeReports").innerHTML=SITE.reports.slice(0,3).map(pubHTML).join("");
 if($("homeIntro")) $("homeIntro").textContent=SITE.intro;
-if($("reportList")) $("reportList").innerHTML=SITE.reports.map(pubHTML).join("");
 if($("photo")&&SITE.photo) $("photo").innerHTML=`<img src="${SITE.photo}" alt="${SITE.name}">`;
-if($("pubList")) $("pubList").innerHTML=SITE.publications.map(pubHTML).join("");
 if($("mediaGrid")) $("mediaGrid").innerHTML=SITE.videos.map(videoHTML).join("");
 if($("clinks")) $("clinks").innerHTML=SITE.social.map(c=>`<a href="${c.url}" target="_blank" rel="noopener">${c.label}</a>`).join("");
 if($("cform")) $("cform").onsubmit=e=>{e.preventDefault();const f=e.target;
   location.href=`mailto:${SITE.email}?subject=${encodeURIComponent("Website message from "+f.name.value)}&body=${encodeURIComponent(f.msg.value+"\n\n"+f.email.value)}`;};
+const T=Object.fromEntries(SITE.themes.map(t=>[t.slug,t]));
+const pubHTML=p=>`<li><span class="yr">${p.year}</span><div><h3>${p.title}</h3><small>${p.venue}</small><br><small>${p.authors||""}</small><div class="tags">${(p.themes||[]).filter(x=>T[x]).map(x=>`<a href="publications.html?theme=${x}">${T[x].name}</a>`).join("")}</div></div><a class="lnk" href="${p.url}" target="_blank" rel="noopener">${p.url.toLowerCase().endsWith(".pdf")?"Open PDF":"Read"}</a></li>`;
+const byType=k=>SITE.works.filter(w=>w.type===k);
+const fill=(id,list)=>{const el=$(id);if(!el)return;if(!list.length){el.closest("section").style.display="none";return;}el.innerHTML=list.map(pubHTML).join("");};
+fill("homeResearch",byType("article").slice(0,4));fill("homeReports",byType("report").slice(0,3));fill("homeBriefs",byType("brief").slice(0,3));fill("homeWP",byType("workingpaper").slice(0,3));
+document.querySelectorAll("[data-themes]").forEach(el=>{el.innerHTML=SITE.themes.map((t,i)=>{const n=SITE.works.filter(w=>(w.themes||[]).includes(t.slug)).length;return `<a class="theme" href="publications.html?theme=${t.slug}"><span>${String(i+1).padStart(2,"0")}</span><h3>${t.name}</h3><p>${t.blurb}</p><em>${n} ${n===1?"output":"outputs"} &rarr;</em></a>`;}).join("");});
+if($("pubSections")){
+ const q=new URLSearchParams(location.search).get("theme");
+ $("themeFilter").innerHTML=`<a class="chip ${q?"":"on"}" href="publications.html">All</a>`+SITE.themes.map(t=>`<a class="chip ${q===t.slug?"on":""}" href="publications.html?theme=${t.slug}">${t.name}</a>`).join("");
+ const list=SITE.works.filter(w=>!q||(w.themes||[]).includes(q));
+ if(q&&T[q])$("themeNote").innerHTML=`Showing outputs on <strong>${T[q].name}</strong>. <a href="publications.html">Show everything</a>`;
+ $("pubSections").innerHTML=SITE.types.map(ty=>{const items=list.filter(w=>w.type===ty.key);return items.length?`<div class="pubgroup"><h2>${ty.name}</h2><ul class="pubs">${items.map(pubHTML).join("")}</ul></div>`:"";}).join("")||'<p class="sub">Nothing is listed under this theme yet.</p>';
+}
 const POSTS_ALL=(typeof POSTS!=="undefined"?POSTS:[]).filter(p=>!p.draft).sort((a,b)=>b.date.localeCompare(a.date));
 const esc=t=>t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
 const inline=t=>esc(t).replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/\*(.+?)\*/g,"<em>$1</em>").replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>');
@@ -193,12 +482,12 @@ if(reduce){ready=true;pimg.classList.add("ready");}else dotIntro();
 function update(){
  const stage=$("stage"),W=stage.clientWidth,w=portrait.offsetWidth,mobile=W<=820;
  const max=story.offsetHeight-innerHeight, p=reduce?1:clamp(scrollY/max);
- const startX=(W-w)/2, endRight=Math.max((W-1160)/2,0)+28, endX=W-endRight-w;
+ const startX=(W-w)/2, endRight=Math.max((W-1500)/2,0)+Math.min(72,Math.max(24,W*0.05)), endX=W-endRight-w;
  const s=mobile?0:ease(clamp((p-0.25)/0.45));
  strips.forEach((el,i)=>{const dir=i%2?1:-1;el.style.transform=`translateY(${dir*Math.sin(Math.PI*s)*(16+i*4)}px)`;});
  portrait.style.transform=`translateX(${startX+(endX-startX)*s}px)`;
  const c=ease(clamp((p-(mobile?0.3:0.5))/0.3));
- copy.style.opacity=c; copy.style.transform=(mobile?"":"translateY(-50%) ")+`translateX(${(1-c)*-40}px)`;
+ copy.style.opacity=c;copy.style.visibility=c<0.05?"hidden":"visible"; copy.style.transform=(mobile?"":"translateY(-50%) ")+`translateX(${(1-c)*-40}px)`;
  const fade=1-clamp(p/0.3);
  big.style.opacity=fade;big.style.transform=`translateY(-50%) translateX(${-p*220}px)`;
  tag.style.opacity=fade;eb.style.opacity=fade;tag.style.transform=`translateY(-50%) translateX(${-p*120}px)`;
