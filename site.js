@@ -23,9 +23,9 @@ const SITE = {
       "url": "mailto:shajoelake@gmail.com"
     }
   ],
-  "intro": "Shajoe is a researcher, thinker and writer curious about how our world was shaped into its present form—and how we can begin unlearning and unpacking those structures. Moving across society, law and culture, his work explores critical ways to address the biggest challenges of our time, driven by a commitment to building a just, liberated future that honours and accommodates the beauty of our diverse human collective.",
+  "intro": "I am a researcher, scholar and writer curious about how our world was shaped into its present form—and what we can, should and are doing to address the most complex challenges we face. As a transdisciplinary researcher, my work moves across health, law and technology, using critical and creative methods. I am driven by a commitment to building a just, liberated future that honours and accommodates the beauty of our diverse human collective.",
   "bio": [
-      "I am a <a target=\"_blank\" rel=\"noopener\" href=\"https://warwick.ac.uk/fac/soc/law/student-hub/pg/extra-pgr/students-law/shajoe-lake/\">PhD candidate</a> at the School of Law, University of Warwick, supported by a UKRI ESRC Doctoral Scholarship. As a transdisciplinary scholar, writer and educator, I adopt a critical and creative approach to investigating the social dimensions of health, law and medicine—to imagine a world where all people can live long, healthy and happy lives. My dissertation examines how One Health constitutes and governs human and nonhuman life through international law, drawing on archival and ethnographic research to investigate how political and economic relations shape these forms of legal subjectivity.",
+      "I am a <a target=\"_blank\" rel=\"noopener\" href=\"https://warwick.ac.uk/fac/soc/law/student-hub/pg/extra-pgr/students-law/shajoe-lake/\">PhD candidate</a> at the School of Law, University of Warwick, supported by a UKRI ESRC Doctoral Scholarship. As a transdisciplinary scholar, writer and educator, I adopt a critical and creative approach to investigating the social dimensions of health, law and technology, to imagine a world where all people can live long, healthy and happy lives. My dissertation examines how One Health constitutes and governs human and nonhuman life through international law, drawing on archival and ethnographic research to investigate how political and economic relations shape these forms of legal subjectivity.",
       "As a Research Assistant at the <a target=\"_blank\" rel=\"noopener\" href=\"https://warwick.ac.uk/fac/soc/law/research/centres/centre-global-health-law/app/\">Centre for Global Health Law</a>, I support two Wellcome Trust funded projects examining <a target=\"_blank\" rel=\"noopener\" href=\"https://warwick.ac.uk/fac/soc/law/research/centres/centre-global-health-law/app/\">digital health data regulation in sub-Saharan Africa</a> and <a target=\"_blank\" rel=\"noopener\" href=\"https://www.ethox.ox.ac.uk/Our-research/major-programmes/after-the-end\">the aftermath of death and disease in global health</a>.",
       "For the past 7 years, I have worked as an international lawyer, researcher and global health consultant, helping governments, international organisations, nonprofits and private sector stakeholders work through complex legal and regulatory challenges, turning legal and scientific evidence into practical solutions that support effective decision-making. My work spans Africa, the Caribbean, Europe, South America and North America, covering public health, NCDs, food policy, One Health, antimicrobial resistance, digital health and AI, and consumer protection.",
       "Previously, I was a Research Fellow at the Digital Transformations for Health Lab, University of Geneva Faculty of Medicine based at Campus Biotech in Geneva, Switzerland. Prior to that, I was also an <a target=\"_blank\" rel=\"noopener\" href=\"https://www.globalstrategylab.org/our-team/#lab-emeriti\">International Legal Adviser</a> at the Global Strategy Lab at Osgoode Hall Law School, York University, where I advised public and third sector stakeholders on the design of legal instruments to govern One Health and antimicrobial resistance. I was also a <a target=\"_blank\" rel=\"noopener\" href=\"https://oneill.law.georgetown.edu/experts/shajoe-j-lake/\">Research Fellow</a> at the O’Neill Institute, Georgetown Law, where I led and supported academic, technical and capacity building initiatives across Latin America and the Caribbean. I am also a Bloomberg Philanthropies <a target=\"_blank\" rel=\"noopener\" href=\"https://www.vitalstrategies.org/food-policy-fellows/\">Healthy Food Policy Fellow</a>.",
@@ -438,7 +438,7 @@ document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
 
 (function(){
 const story=$("story"); if(!story) return;
-const portrait=$("portrait"),pimg=$("pimg"),copy=$("copy"),big=$("bigname"),hint=$("hint"),tag=$("tagline"),cv=$("dots");
+const portrait=$("portrait"),pimg=$("pimg"),copy=$("copy"),big=$("bigname"),tag=$("tagline"),cv=$("dots");
 $("pcons").innerHTML=[["ORCID",SITE.orcid,ICONS.orcid],["LinkedIn","https://www.linkedin.com/in/shajoelake/",ICONS.linkedin],["Email","mailto:"+SITE.email,ICONS.mail]].map(a=>`<a href="${a[1]}" ${a[1].startsWith("http")?'target="_blank" rel="noopener"':""} aria-label="${a[0]}" title="${a[0]}">${a[2]}</a>`).join("");
 const split=(el,base)=>{let n=0;[...el.childNodes].forEach(node=>{const txt=node.textContent;const frag=document.createDocumentFragment();[...txt].forEach(ch=>{const sp=document.createElement("span");sp.textContent=ch;sp.style.setProperty("--i",base+n++);frag.appendChild(sp);});node.replaceWith(frag);});return n;};
 split(big,0);
@@ -492,8 +492,34 @@ function update(){
  const fade=1-clamp(p/0.3);
  big.style.opacity=fade;big.style.transform=`translateY(-50%) translateX(${-p*220}px)`;
  tag.style.opacity=fade;eb.style.opacity=fade;tag.style.transform=`translateY(-50%) translateX(${-p*120}px)`;
- hint.style.opacity=1-clamp(p/0.15);
+ 
  portrait.querySelector(".pcons").style.opacity=1;
 }
 addEventListener("scroll",update,{passive:true});addEventListener("resize",update);update();
+})();
+
+(function(){
+if(matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+const rnd=(a,b)=>a+Math.random()*(b-a);
+document.querySelectorAll("section h2,.pagehead h1").forEach(h=>{
+  if(h.dataset.split||h.children.length) return; h.dataset.split=1;
+  const txt=h.textContent; h.setAttribute("aria-label",txt); h.textContent="";
+  let k=0;
+  txt.split(" ").forEach((w,wi,arr)=>{
+    const ws=document.createElement("span");ws.className="wd";ws.setAttribute("aria-hidden","true");
+    [...w].forEach(ch=>{const s=document.createElement("span");s.className="ltr";s.textContent=ch;
+      s.style.setProperty("--x",rnd(-60,60).toFixed(0)+"px");s.style.setProperty("--y",rnd(-50,50).toFixed(0)+"px");s.style.setProperty("--k",k++);ws.appendChild(s);});
+    h.appendChild(ws); if(wi<arr.length-1) h.appendChild(document.createTextNode(" "));
+  });
+  if(h.closest(".pagehead")) setTimeout(()=>h.classList.add("go"),250);
+});
+document.querySelectorAll(".pubs li,.themes .theme,.scroller>*,.grid>*,.quals li").forEach(el=>{
+  const sib=[...el.parentNode.children]; el.classList.add("stg"); el.style.setProperty("--k",sib.indexOf(el));
+});
+})();
+
+(function(){
+if(matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add(e.target.matches("h1,h2")?"go":"on");o.unobserve(e.target);}}),{threshold:.1,rootMargin:"0px 0px -3% 0px"});
+document.querySelectorAll(".stg,section h2[data-split],.pagehead h1[data-split]").forEach(el=>o.observe(el));
 })();
